@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_2" data-name="레이어 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 205.9 45.1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#_무제_그라디언트_15);
+      }
+
+      .cls-1, .cls-2 {
+        fill-rule: evenodd;
+      }
+    </style>
+    <linearGradient id="_무제_그라디언트_15" data-name="무제 그라디언트 15" x1="26.35" y1="-571.68" x2="25.35" y2="-571.68" gradientTransform="translate(-5219.2963 -22333.2156) scale(205.9 -39.1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e6ea4"/>
+      <stop offset="1" stop-color="#64b581"/>
+    </linearGradient>
+  </defs>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path class="cls-1" d="M0,0h205.9l-20,39.1H0V0Z"/>
+      <path class="cls-2" d="M0,39.1h6v6"/>
+    </g>
+  </g>
+</svg>

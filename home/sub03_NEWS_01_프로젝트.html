@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ko">
+<head
+data-aos
+data-aos-anchor
+data-aos-delay
+data-aos-duration
+data-aos-anchor-placement
+data-aos-easing
+>
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta
+name="viewport"
+content="user-scalable=no, width=device-width, initial-scale=1.0"
+/>
+<title>게시판 기본</title>
+<link rel="stylesheet" href="css/default.css" />
+<link rel="stylesheet" href="css/libs/jquery-ui.min.css" />
+<link rel="stylesheet" href="css/libs/aos.css" />
+<link rel="stylesheet" href="css/libs/slick.css" />
+<link rel="stylesheet" href="css/libs/swiper.min.css" />
+<link rel="stylesheet" href="css/libs/lightbox.min.css" />
+<link rel="stylesheet" href="css/libs/splitting.css" />
+<link rel="stylesheet" href="css/common.css" />
+<link rel="stylesheet" href="css/board.css" />
+<link rel="stylesheet" href="css/sub.css" />
+<script src="js/libs/lightbox-plus-jquery.min.js"></script>
+<script src="js/libs/jquery.min.js"></script>
+<script src="js/libs/jquery-ui.min.js"></script>
+<script src="js/libs/slick.min.js"></script>
+<script src="js/libs/swiper.min.js"></script>
+<script src="js/libs/splitting.min.js"></script>
+<script src="js/libs/aos.js"></script>
+<script defer src="js/common.js"></script>
+<script defer src="js/sub.js"></script>
+<script defer src="js/board.js"></script>
+</head>
+
+<body class="body-sub">
+  <div id="skip-nav"></div>
+  <div id="wrap">
+    <header class="header"></header>
+    <main>
+      <section class="sub-visual nth-4"></section>
+      <nav class="sub-tab inner"></nav>
+      <section class="sub-content" id="content">
+        <header class="sub-content-tit">
+          <h3>공지사항</h3>
+        </header>
+        <div class="sub-content-wrap">
+          <!-- 콘텐츠 시작 -->
+          
+          <div class="board-wrap newBoard inner">
+            <div class="board-top" data-aos="fade-up">
+              <div class="board-search">
+                <form
+                name="search"
+                id="searchForm"
+                method="get"
+                action="sub.php"
+                >
+                <fieldset>
+                  <div class="search-select">
+                    <label for="select" class="select-label is-selected">전체</label>
+                    <select name="search" id="select" class="base-select">
+                      <option value="all">전체</option>
+                      <option value="1">연구용역</option>
+                      <option value="2">R&amp;D</option>
+                      <option value="3">세미나</option>
+                      <option value="4">프로젝트</option>
+                    </select>
+                  </div>
+                  
+                  <!-- 
+                  검색 
+                  <div class="search-kwd">
+                    <label for="kwd">검색어입력</label>
+                    <input
+                    type="text"
+                    name="kwd"
+                    id="kwd"
+                    placeholder="검색어입력"
+                    maxlength="20"
+                    value=""
+                    />
+                    <button class="search-btn" type="button">
+                      <span></span>
+                    </button>
+                  </div> 
+                  
+                  -->
+                  
+                  
+                  
+                </fieldset>
+              </form>
+            </div>
+            <!-- List 상단 : S  - total, page-->
+            <!-- 
+            <div class="board-count">
+              <div class="text-total">
+                <p>Total :</p>
+                <p>1</p>
+              </div>
+              <div class="text-page">
+                <p>page :</p>
+                <p><span>1</span> / 1</p>
+              </div>
+            </div>
+            
+            -->
+          </div>
+          <!--// List 상단 : E -->
+          
+          <!-- 리스트 -->
+          <form
+          name="listForm"
+          id="listForm"
+          method="post"
+          action="sub.php"
+          onsubmit="return listDelCheck(this);"
+          >
+          <!-- List : S //-->
+          <div class="newBoard__list" data-aos="fade-up">
+            <ul class="board-list">
+              <li class="board-item">
+                <p class="label" title="프로젝트명"><span>R&amp;D</span></p><!-- 프로젝터 명 : 연구용역, R&d, 세미나, 프로젝트 -->
+                <a href="#" class="title" title="제목" data-reply="reply"><!-- 새글 :new , 비밀글  : lock, 답글 : reply 클래스 추가-->
+                  <span class="js-dot">
+                    2026 한국수자원학회 학술발표회 도시침수 모니터링 기술 개발 및 플랫폼 구축 발표
+                  </span>
+                </a>
+                <p class="board-info">
+                  <!-- 첨부파일이 있을 경우 attach 클래스 추가 -->
+                  <span class="date" title="등록일">26.06.30</span>
+                </p>
+              </li>
+              <li class="board-item">
+                <p class="label" title="프로젝트명"><span>연구용역</span></p><!-- 프로젝터 명 : 연구용역, R&d, 세미나, 프로젝트 -->
+                <a href="#" class="title" title="제목" data-reply="reply">
+                  <span class="js-dot">
+                    환경부 / 물리-가상 센서 네트워크 기반 수자원시설 재해 조기감지 및 대응 기술 개발
+                  </span>
+                </a>
+                <p class="board-info">
+                  <!-- 첨부파일이 있을 경우 attach 클래스 추가 -->
+                  <span class="date" title="등록일">26.06.30</span>
+                </p>
+              </li>
+              <li class="board-item">
+                <p class="label" title="프로젝트명"><span>세미나</span></p><!-- 프로젝터 명 : 연구용역, R&d, 세미나, 프로젝트 -->
+                <a href="#" class="title" title="제목" data-reply="reply">
+                  <span class="js-dot">
+                   2026 한국수자원학회 학술발표회 도시침수 모니터링 기술 개발 및 플랫폼 구축 발표
+                  </span>
+                </a>
+                <p class="board-info">
+                  <!-- 첨부파일이 있을 경우 attach 클래스 추가 -->
+                  <span class="date" title="등록일">26.06.30</span>
+                </p>
+              </li>
+              <li class="board-item">
+                <p class="label" title="프로젝트명"><span>연구용역</span></p><!-- 프로젝터 명 : 연구용역, R&d, 세미나, 프로젝트 -->
+                <a href="#" class="title" title="제목" data-reply="reply">
+                  <span class="js-dot">
+                    환경부 / 물리-가상 센서 네트워크 기반 수자원시설 재해 조기감지 및 대응 기술 개발
+                  </span>
+                </a>
+                <p class="board-info">
+                  <!-- 첨부파일이 있을 경우 attach 클래스 추가 -->
+                  <span class="date" title="등록일">26.06.30</span>
+                </p>
+              </li>
+              <li class="board-item">
+                <p class="label" title="프로젝트명"><span>logo</span></p><!-- 프로젝터 명 : 연구용역, R&d, 세미나, 프로젝트 -->
+                <a href="#" class="title" title="제목" data-reply="reply">
+                  <span class="js-dot">
+                    두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트두줄테스트
+                  </span>
+                </a>
+                <p class="board-info">
+                  <!-- 첨부파일이 있을 경우 attach 클래스 추가 -->
+                  <span class="date" title="등록일">26.06.30</span>
+                </p>
+              </li>
+              <li class="board-item">
+                <p class="label" title="프로젝트명"><span>연구용역</span></p><!-- 프로젝터 명 : 연구용역, R&d, 세미나, 프로젝트 -->
+                <a href="#" class="title" title="제목" data-reply="reply">
+                  <span class="js-dot">
+                    환경부 / 물리-가상 센서 네트워크 기반 수자원시설 재해 조기감지 및 대응 기술 개발
+                  </span>
+                </a>
+                <p class="board-info">
+                  <!-- 첨부파일이 있을 경우 attach 클래스 추가 -->
+                  <span class="date" title="등록일">26.06.30</span>
+                </p>
+              </li>
+              <li class="board-item">
+                <p class="label" title="프로젝트명"><span>연구용역</span></p><!-- 프로젝터 명 : 연구용역, R&d, 세미나, 프로젝트 -->
+                <a href="#" class="title" title="제목" data-reply="reply">
+                  <span class="js-dot">
+                    환경부 / 물리-가상 센서 네트워크 기반 수자원시설 재해 조기감지 및 대응 기술 개발
+                  </span>
+                </a>
+                <p class="board-info">
+                  <!-- 첨부파일이 있을 경우 attach 클래스 추가 -->
+                  <span class="date" title="등록일">26.06.30</span>
+                </p>
+              </li>            <li class="board-item">
+                <p class="label" title="프로젝트명"><span>연구용역</span></p><!-- 프로젝터 명 : 연구용역, R&d, 세미나, 프로젝트 -->
+                <a href="#" class="title" title="제목" data-reply="reply">
+                  <span class="js-dot">
+                    환경부 / 물리-가상 센서 네트워크 기반 수자원시설 재해 조기감지 및 대응 기술 개발
+                  </span>
+                </a>
+                <p class="board-info">
+                  <!-- 첨부파일이 있을 경우 attach 클래스 추가 -->
+                  <span class="date" title="등록일">26.06.30</span>
+                </p>
+              </li>
+              <li class="board-item">
+                <p class="label" title="프로젝트명"><span>연구용역</span></p><!-- 프로젝터 명 : 연구용역, R&d, 세미나, 프로젝트 -->
+                <a href="#" class="title" title="제목" data-reply="reply">
+                  <span class="js-dot">
+                    환경부 / 물리-가상 센서 네트워크 기반 수자원시설 재해 조기감지 및 대응 기술 개발
+                  </span>
+                </a>
+                <p class="board-info">
+                  <!-- 첨부파일이 있을 경우 attach 클래스 추가 -->
+                  <span class="date" title="등록일">26.06.30</span>
+                </p>
+              </li>
+              <li class="board-item">
+                <p class="label" title="프로젝트명"><span>연구용역</span></p><!-- 프로젝터 명 : 연구용역, R&d, 세미나, 프로젝트 -->
+                <a href="#" class="title" title="제목" data-reply="reply">
+                  <span class="js-dot">
+                    환경부 / 물리-가상 센서 네트워크 기반 수자원시설 재해 조기감지 및 대응 기술 개발
+                  </span>
+                </a>
+                <p class="board-info">
+                  <!-- 첨부파일이 있을 경우 attach 클래스 추가 -->
+                  <span class="date" title="등록일">26.06.30</span>
+                </p>
+              </li>
+            </ul>
+          </div>
+          
+          
+          <!-- pagenation - 숫자로 사용 할 경우 비활성화 해지  -->
+          <!--<nav class="board-bottom" data-aos="fade-up">
+            <div class="board-page-btn">
+              <a href="#l1" class="prev_end"> </a>
+              <a href="#l2" class="prev"> </a>
+            </div>
+            
+            <ul class="board-pagelist">
+              <li class="on">
+                <a href="#none"><span>1</span></a>
+              </li>
+              <li>
+                <a href="#"><span>2</span></a>
+              </li>
+              <li>
+                <a href="#"><span>3</span></a>
+              </li>
+              <li>
+                <a href="#"><span>4</span></a>
+              </li>
+              <li>
+                <a href="#"><span>5</span></a>
+              </li>
+              <li>
+                <a href="#"><span>6</span></a>
+              </li>
+              <li>
+                <a href="#"><span>7</span></a>
+              </li>
+              <li>
+                <a href="#"><span>8</span></a>
+              </li>
+              <li>
+                <a href="#"><span>9</span></a>
+              </li>
+              <li>
+                <a href="#"><span>10</span></a>
+              </li>
+            </ul>
+            <div class="board-page-btn">
+              <a href="#r1" class="next"> </a>
+              <a href="#r2" class="next_end"> </a>
+            </div>
+          </nav>-->
+          <!-- //pagenation -->
+          
+          <div class="newBoard__btn" data-aos="fade-up">
+   
+            <div class="newBoard__btn-wrap">
+              
+              <div class="btn_w">
+                <button title="더보기" class="btn type1" type="submit">
+                  <i class="ico more"></i>더보기
+                </button>
+              </div>
+            </div>
+            
+            
+            
+            
+            
+            <!--
+            <button title="선택삭제" class="btn type4" type="submit">
+              <span>선택삭제</span>
+            </button> -->
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+  
+  <!-- 콘텐츠 끝 -->
+</div>
+</section>
+</main>
+
+<footer class="footer"></footer>
+</div>
+<div id="modal"></div>
+</body>
+</html>

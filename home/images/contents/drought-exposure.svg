@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_2" data-name="레이어 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 47.56 34.47">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <circle class="cls-1" cx="32.12" cy="8.11" r="8.11"/>
+      <path class="cls-1" d="M16.68,34.47h0c0-8.53,6.91-15.44,15.44-15.44h0c8.53,0,15.44,6.91,15.44,15.44h0"/>
+      <circle class="cls-1" cx="12.78" cy="12.65" r="6.71"/>
+      <path class="cls-1" d="M12.78,21.69c-7.06,0-12.78,5.72-12.78,12.78h13.49c0-4.52,1.95-8.57,5.04-11.39-1.73-.88-3.69-1.38-5.76-1.38h0Z"/>
+    </g>
+  </g>
+</svg>

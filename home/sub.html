@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="ko">
+<head data-aos data-aos-anchor data-aos-delay data-aos-duration data-aos-anchor-placement data-aos-easing>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="user-scalable=no, width=device-width, initial-scale=1.0" />
+  <title>수행실적</title>
+  <link rel="stylesheet" href="css/default.css" />
+  <link rel="stylesheet" href="css/libs/jquery-ui.min.css" />
+  <link rel="stylesheet" href="css/libs/aos.css" />
+  <link rel="stylesheet" href="css/libs/slick.css" />
+  <link rel="stylesheet" href="css/libs/swiper.min.css" />
+  <link rel="stylesheet" href="css/libs/lightbox.min.css" />
+  <link rel="stylesheet" href="css/libs/splitting.css" />
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/board.css" />
+  <link rel="stylesheet" href="css/sub.css" />
+  <script src="js/libs/lightbox-plus-jquery.min.js"></script>
+  <script src="js/libs/jquery.min.js"></script>
+  <script src="js/libs/jquery-ui.min.js"></script>
+  <script src="js/libs/slick.min.js"></script>
+  <script src="js/libs/swiper.min.js"></script>
+  <script src="js/libs/splitting.min.js"></script>
+  <script src="js/libs/aos.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/sub.js"></script>
+  <script defer src="js/board.js"></script>
+</head>
+
+<body class="body-sub">
+  <div id="skip-nav"></div>
+  <div id="wrap">
+    <header class="header">
+      <div class="header-inner">
+        <h1 class="header-logo">
+          <a href="main.html">
+            <img src="images/common/logo.svg" alt="TAEKSAN 로고" id="header-logo" />
+            <img src="images/common/logo_white.svg" id="header-logo-white" />
+          </a>
+          <span class="header-logo-slogan">Smarter Sensing, Safer Future</span>
+        </h1>
+        <nav id="gnb" class="gnb">
+          <ul class="gnb-wrap">
+            <li class="depth1">
+              <a href="#"><span>R&amp;D</span></a>
+              <div class="depth2">
+                <ul>
+                  <li>
+                    <a href="#"><span>홍수</span></a>
+                  </li>
+                  <li>
+                    <a href="#"><span>토사재해</span></a>
+                  </li>
+                  <li>
+                    <a href="#"><span>가뭄</span></a>
+                  </li>
+                  <li>
+                    <a href="#"><span>기후변화</span></a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="depth1">
+              <a href="#"><span>ICT</span></a>
+              <div class="depth2">
+                <ul>
+                  <li>
+                    <a href="#"><span>리빙랩</span></a>
+                  </li>
+                  <li>
+                    <a href="#"><span>침수예경보</span></a>
+                  </li>
+                  <li>
+                    <a href="#"><span>계측관리시스템</span></a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="depth1">
+              <a href="#"><span>NEWS</span></a>
+              <div class="depth2">
+                <ul>
+                  <li>
+                    <a href="#"><span>프로젝트</span></a>
+                  </li>
+                  <li>
+                    <a href="#"><span>택산소식</span></a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="depth1">
+              <a href="#"><span>TAEKSAN</span></a>
+              <div class="depth2">
+                <ul>
+                  <li>
+                    <a href="#"><span>인사말</span></a>
+                  </li>
+                  <li>
+                    <a href="#"><span>회사소개</span></a>
+                  </li>
+                  <li>
+                    <a href="#"><span>조직구성</span></a>
+                  </li>
+                  <li>
+                    <a href="#"><span>수행실정</span></a>
+                  </li>
+                  <li>
+                    <a href="#"><span>CONTACT</span></a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <nav class="header-util">
+          <div class="util-lang">
+            <a href="#" class="contact-btn"><span>CONTACT</span></a>
+            <!--<button
+              type="button"
+              class="util-lang-btn"
+              aria-label="언어 선택창 열기"
+            ></button>
+            <ul class="util-lang-list">
+              <li class="on">
+                <a href="#"><span>KOR</span></a>
+              </li>
+              <li>
+                <a href="#"><span>ENG</span></a>
+              </li>
+            </ul>-->
+          </div>
+          <button type="button" class="util-allmenu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </nav>
+      </div>
+      
+      <div class="allmenu" aria-hidden="true">
+        <div class="allmenu-wrap">
+          <nav class="allmenu-cont">
+            <ul class="allmenu-list">
+              <li class="all-depth1">
+                <button type="button" class="all-depth1-btn">
+                  <span>R&amp;D</span>
+                </button>
+                <div class="all-depth2">
+                  <ul>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>홍수</span></a>
+                    </li>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>토사재해</span></a>
+                    </li>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>가뭄</span></a>
+                    </li>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>기후변화</span></a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li class="all-depth1">
+                <button type="button" class="all-depth1-btn">
+                  <span>ICT</span>
+                </button>
+                <div class="all-depth2">
+                  <ul>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>리빙랩</span></a>
+                    </li>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>침수예경보</span></a>
+                    </li>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>계측관리시스템</span></a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li class="all-depth1">
+                <button type="button" class="all-depth1-btn">
+                  <span>NEWS</span>
+                </button>
+                <div class="all-depth2">
+                  <ul>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>프로젝트</span></a>
+                    </li>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>택산소식</span></a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li class="all-depth1">
+                <button type="button" class="all-depth1-btn">
+                  <span>TAEKSAN</span>
+                </button>
+                <div class="all-depth2">
+                  <ul>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>인사말</span></a>
+                    </li>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>회사소개</span></a>
+                    </li>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>조직구성</span></a>
+                    </li>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>수행실적</span></a>
+                    </li>
+                    <li>
+                      <a href="#" class="all-depth2-btn"><span>CONTACT</span></a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      
+      <span class="gnb-dim"></span>
+    </header>
+    <main>
+      <section class="sub-visual nth-1">
+
+        <div class="sub-visual-bg">
+          <span style="background-image: url(images/common/sub_visual04.jpg)"></span><!-- sub_visual 숫자 변경 -->
+        </div>
+        <div class="sub-visual-txt inner">
+          <h2 class="sub-visual-tit">TAEKSAN</h2>
+          <p class="sub-visual-slogan">미래를 연결하는 AI · ICT 전문기업</p>
+        </div>
+      </section>
+      <nav class="sub-tab inner">
+
+        <div class="sub-tab-inner">
+          <button type="button" class="sub-tab-btn"><span>활성화된메뉴</span></button>
+          <div class="sub-tab-list">
+            <ul>
+              <li><a href="#"><span>DEPTH2-1</span></a></li>
+              <li><a href="#"><span>DEPTH2-2</span></a></li>
+              <li><a href="#"><span>DEPTH2-3</span></a></li>
+              <li class="on"><a href="#"><span>활성화된메뉴</span></a></li><!-- on 클래스 추가 -->
+              <li><a href="#"><span>DEPTH2-5</span></a></li>
+              <li><a href="#"><span>DEPTH2-6</span></a></li>
+            </ul>
+          </div>
+          </div>
+
+      </nav>
+      <section class="sub-content" id="content">
+        
+        <header class="sub-content-tit"><h3>홍수</h3></header>
+        
+        <div class="sub-content-wrap">
+          
+          
+          <div class="inner">
+            <!-- 홍수 -->
+            <div class="flood-page">
+              <div class="cont-top-title">
+                <p data-aos="fade-up"><strong>AI홍수예보 체계 구축을 위한 </strong></p>
+                <p data-aos="fade-up">홍수특보지점 및 하천 취약지구 기준수위와 댐 방류 제약사항 분석 연구</p>
+              </div>
+              <!--// cont-top-title-->
+              
+              <div class="flood-panel" data-aos="fade-up" data-aos-delay="100">
+                <div class="flood-panel-head">
+                  <h3>AI 홍수예보체계 수립을 위한 AI 홍수예보 확대지점 기준수위 및 하천 수위강우 수문상황 분석</h3>
+                  <p>
+                    한강권역 국가지방하천을 대상으로 변화된 하천환경을 반영,<br>
+                    홍수피해 예방 및 예보체계 확립을 위해 위기경보 단계별기준수위 검토(1), 취약지구 홍수정보제공 기준 개선(2,3), 수문 상황분석자료 제시(4)
+                  </p>
+                </div>
+                
+                <picture class="responsive-img">
+                  <source media="(max-width: 768px)" srcset="images/contents/flood-map-mo.png">
+                  <img src="images/contents/flood-map-pc.png" alt="홍수특보지점과 하천 취약지구 분석 지도">
+                </picture>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--//history-->
+      </div>
+      <!-- cont-inner -->
+    </div>
+    <!-- sub-content-wrap -->
+  </section>
+  <!-- //content -->
+</main>
+<footer class="footer">
+  
+
+<div class="footer-top">
+  <nav class="footer-menu" aria-hidden="true">
+    <div class="footer-menu-wrap">
+      <nav class="footer-menu-cont">
+        <ul class="footer-menu-list">
+          <li class="footer-depth1">
+            <button type="button" class="footer-depth1-btn">
+              <span>R&amp;D</span>
+            </button>
+            <div class="footer-depth2">
+              <ul>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>홍수</span></a>
+                </li>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>토사재해</span></a>
+                </li>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>가뭄</span></a>
+                </li>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>기후변화</span></a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="footer-depth1">
+            <button type="button" class="footer-depth1-btn">
+              <span>ICT</span>
+            </button>
+            <div class="footer-depth2">
+              <ul>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>리빙랩</span></a>
+                  
+                </li>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>침수예경보</span></a>
+                  
+                </li>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>계측관리시스템</span></a>
+                </li>
+                
+              </ul>
+            </div>
+          </li>
+          <li class="footer-depth1">
+            <button type="button" class="footer-depth1-btn">
+              <span>NEWS</span>
+            </button>
+            <div class="footer-depth2">
+              <ul>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>프로젝트</span></a>
+                </li>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>택산소식</span></a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="footer-depth1">
+            <button type="button" class="footer-depth1-btn">
+              <span>TAEKSAN</span>
+            </button>
+            <div class="footer-depth2">
+              <ul>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>인사말</span></a>
+                </li>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>회사소개</span></a>
+                </li>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>조직구성</span></a>
+                </li>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>수행실적</span></a>
+                </li>
+                <li>
+                  <a href="#" class="footer-depth2-btn"><span>CONTACT</span></a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          
+        </ul>
+      </nav>
+    </div>
+  </nav>
+</div>
+<!--//footer-top-->
+
+<!--footer-bottom-->
+<div class="footer-bottom">
+  <h2 class="footer-logo"><img src="images/common/footer-logo.svg" alt="하단 로고"></h2>
+  <!--<ul class="footer-menu">
+    <li class="item"><a href="#modal-privacy">개인정보처리방침</a></li>
+    <li class="item"><a href="#modal-mail">이메일무단수집거부</a></li>
+  </ul>-->
+  
+  <ul class="footer-info">
+    <li>(주)택산</li>
+    <li>대표이사 배상영</li>
+    <li>사업자등록번호 252-86-02791</li>
+    <li>(12925) 경기도 하남시 미사대로 510 한강미사 아이에스비즈 512호 </li>
+  </ul>
+  <address class="footer-contact">
+    <dl class="item">
+      <dt>T.</dt>
+      <dd><a href="tel:031.793.5834">031.793.5834</a></dd>
+    </dl>
+    <dl class="item">
+      <dt>F.</dt>
+      <dd><a href="tel:031.793.7357">031.793.7357 </a></dd>
+    </dl>
+    <dl class="item">
+      <dt>E.</dt>
+      <dd><a href="mailto:help@taeksan.co.kr">help@taeksan.co.kr </a></dd>
+    </dl>
+  </address>
+  
+  
+  <a href="#" class="contact-btn"><span>CONTACT</span></a>
+  
+  
+  
+  <p class="footer-copy">COPYRIGHT © 2026 TAEKSAN. ALL RIGHTS RESERVED.</p>
+</div>
+
+<button type="button" class="top-btn">
+  <span class="blind">맨 위로 가기</span>
+</button>
+<!--//footer-bottom -->
+
+</footer>
+</div>
+<div id="modal"></div>
+</body>
+</html>

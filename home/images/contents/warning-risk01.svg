@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_2" data-name="레이어 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 169.42 109.02">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f9a22d;
+      }
+
+      .cls-2 {
+        fill: #ee452f;
+      }
+
+      .cls-3 {
+        fill: #fde82a;
+      }
+
+      .cls-4 {
+        fill: #38b44e;
+      }
+
+      .cls-5 {
+        font-family: Pretendard-Bold-KSCpc-EUC-H, Pretendard;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .cls-5, .cls-6 {
+        fill: #231f20;
+      }
+
+      .cls-6 {
+        font-family: Pretendard-SemiBold-KSCpc-EUC-H, Pretendard;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .cls-7 {
+        fill: #333;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path d="M24.85,40.93l-.15.15.15.15.15-.15-.15-.15Z"/>
+      <rect x="24.74" y="40.98" width=".22" height=".22" transform="translate(-21.78 29.61) rotate(-45)"/>
+      <path class="cls-4" d="M0,100.93v.11s43.13,0,43.13,0c0-11.42,4.61-21.77,12.08-29.27l.15-.15-.15-.15-30.26-30.26-.15-.15-.15.15C9.41,56.51,0,77.62,0,100.93Z"/>
+      <path class="cls-3" d="M24.79,41.04l.15.15,30.26,30.26.15.15c7.48-7.44,17.78-12.05,29.16-12.08h.22s0-43.35,0-43.35h-.22c-23.33.06-44.44,9.55-59.73,24.85Z"/>
+      <path class="cls-1" d="M84.74,16.19v43.35c11.38.03,21.68,4.64,29.16,12.08l.15.15,30.53-30.53-.15-.15.15-.15c-15.33-15.29-36.48-24.74-59.84-24.74Z"/>
+      <path class="cls-2" d="M122.91,85.08c2.04,4.91,3.17,10.29,3.17,15.94h43.35s0-.11,0-.11c0-23.36-9.45-44.51-24.74-59.84l-30.68,30.68c2.73,2.74,5.08,5.87,6.96,9.29l1.95,4.04Z"/>
+      <text class="cls-6" transform="translate(18.53 94.88) rotate(-101.5)"><tspan x="0" y="0">V</tspan></text>
+      <text class="cls-6" transform="translate(17.7 88.26) rotate(-84.42)"><tspan x="0" y="0">e</tspan></text>
+      <text class="cls-6" transform="translate(18.33 81.99) rotate(-79.53)"><tspan x="0" y="0">r</tspan></text>
+      <text class="cls-6" transform="translate(18.99 77.86) rotate(-72.92)"><tspan x="0" y="0">y</tspan></text>
+      <text class="cls-6" transform="translate(20.85 72.06) rotate(-66.71)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(21.8 69.82) rotate(-63)"><tspan x="0" y="0">l</tspan></text>
+      <text class="cls-6" transform="translate(22.77 67.63) rotate(-56.88)"><tspan x="0" y="0">o</tspan></text>
+      <text class="cls-6" transform="translate(26.1 62.37) rotate(-49.49)"><tspan x="0" y="0">w</tspan></text>
+      <path class="cls-7" d="M81.15,89.71c-.07.06-.15.12-.22.19-1.25,1.09-2.19,2.56-2.61,4.29-.01.04-.02.07-.03.11,0,.03-.02.07-.02.11-.4,1.82-.17,3.63.55,5.22.04.09.08.18.13.27l-30.47-10.3-.22-.07-19.98-6.75h0s-.03,0-.03,0l.03-.22,21.91,2.97.24.03,30.73,4.17Z"/>
+      <text class="cls-6" transform="translate(34.28 54.34) rotate(-81.47)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(34.34 52.89) rotate(-67.52)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(34.78 51.33) rotate(-52.95)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(36.01 49.71) rotate(-40.33)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(37.9 48.1) rotate(-38.55)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(39.83 46.56) rotate(-36.88)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(41.84 45.05) rotate(-35.19)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(43.87 43.61) rotate(-33.52)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(45.93 42.23) rotate(-31.84)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(48.04 40.92) rotate(-30.13)"><tspan x="0" y="0">l</tspan></text>
+      <text class="cls-6" transform="translate(50.18 39.6) rotate(-27.06)"><tspan x="0" y="0">o</tspan></text>
+      <text class="cls-6" transform="translate(55.79 36.63) rotate(-21.84)"><tspan x="0" y="0">w</tspan></text>
+      <text class="cls-6" transform="translate(81.98 33.43) rotate(-36.43)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(83.06 32.44) rotate(-22.47)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(84.47 31.66) rotate(-7.9)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(86.49 31.38) rotate(4.71)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(88.96 31.59) rotate(6.5)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(91.36 31.7) rotate(10.68)"><tspan x="0" y="0">M</tspan></text>
+      <text class="cls-6" transform="translate(101.13 33.61) rotate(16.17)"><tspan x="0" y="0">e</tspan></text>
+      <text class="cls-6" transform="translate(107.25 35.35) rotate(20.63)"><tspan x="0" y="0">d</tspan></text>
+      <text class="cls-6" transform="translate(113.62 37.81) rotate(23.81)"><tspan x="0" y="0">i</tspan></text>
+      <text class="cls-6" transform="translate(115.94 38.76) rotate(26.9)"><tspan x="0" y="0">u</tspan></text>
+      <text class="cls-6" transform="translate(121.77 41.59) rotate(32.45)"><tspan x="0" y="0">m</tspan></text>
+      <text class="cls-6" transform="translate(130.05 47.01) rotate(36.62)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(131.21 51.13) rotate(9.44)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(132.66 51.22) rotate(23.4)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(134.21 51.69) rotate(37.97)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(135.82 52.95) rotate(50.58)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(137.39 54.86) rotate(52.36)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(138.91 56.81) rotate(54.03)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(140.39 58.84) rotate(55.72)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(141.79 60.89) rotate(57.4)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(143.13 62.98) rotate(59.08)"><tspan x="0" y="0"> </tspan></text>
+      <text class="cls-6" transform="translate(144.47 65.02) rotate(62.66)"><tspan x="0" y="0">H</tspan></text>
+      <text class="cls-6" transform="translate(148.15 72.3) rotate(66.28)"><tspan x="0" y="0">i</tspan></text>
+      <text class="cls-6" transform="translate(149.23 74.57) rotate(69.43)"><tspan x="0" y="0">g</tspan></text>
+      <text class="cls-6" transform="translate(151.59 80.84) rotate(73.95)"><tspan x="0" y="0">h</tspan></text>
+      <text class="cls-5" transform="translate(85.15 99.88)"><tspan x="0" y="0">RISK</tspan></text>
+    </g>
+  </g>
+</svg>

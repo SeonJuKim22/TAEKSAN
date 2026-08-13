@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_2" data-name="레이어 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 85.4 119.79">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: url(#linear-gradient-10);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+
+      .cls-2 {
+        stroke: url(#linear-gradient-3);
+      }
+
+      .cls-3 {
+        stroke: url(#linear-gradient-4);
+      }
+
+      .cls-4 {
+        stroke: url(#linear-gradient-7);
+      }
+
+      .cls-5 {
+        stroke: url(#linear-gradient-5);
+      }
+
+      .cls-6 {
+        stroke: url(#linear-gradient-9);
+      }
+
+      .cls-7 {
+        stroke: url(#linear-gradient-2);
+      }
+
+      .cls-8 {
+        stroke: url(#linear-gradient-6);
+      }
+
+      .cls-9 {
+        stroke: url(#linear-gradient-8);
+      }
+
+      .cls-10 {
+        stroke: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0" y1="55.52" x2="85.4" y2="55.52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#63b480"/>
+      <stop offset="1" stop-color="#2070a3"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="32.46" y1="113.92" x2="52.94" y2="113.92" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="26.16" y1="90.01" x2="59.24" y2="90.01" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="47.34" y1="98.23" x2="59.24" y2="98.23" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-5" x1="26.16" y1="98.23" x2="38.06" y2="98.23" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-6" x1="32.61" y1="42.7" x2="52.8" y2="42.7" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-7" x1="32.61" y1="42.7" x2="52.8" y2="42.7" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-8" x1="19.04" y1="42.7" x2="66.36" y2="42.7" gradientTransform="translate(58.33 -15.63) rotate(60)" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-9" x1="19.04" y1="42.7" x2="66.36" y2="42.7" gradientTransform="translate(27.07 -15.63) rotate(30)" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-10" x1="41.2" y1="78.91" x2="44.2" y2="78.91" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path class="cls-10" d="M83.9,42.7C83.9,19.75,65.14,1.18,42.11,1.5,19.57,1.82,1.32,20.49,1.5,43.03c.12,14.88,8.13,27.88,20.05,35.03,3.79,2.27,6.11,6.37,6.11,10.8v13.83c0,3.79,3.07,6.86,6.86,6.86h16.37c3.79,0,6.86-3.07,6.86-6.86v-13.83c0-4.45,2.36-8.54,6.17-10.83,11.98-7.21,19.99-20.33,19.99-35.33Z"/>
+      <path class="cls-7" d="M33.96,109.55c0,4.82,3.91,8.74,8.73,8.74s8.74-3.91,8.74-8.74"/>
+      <line class="cls-2" x1="27.66" y1="90.01" x2="57.74" y2="90.01"/>
+      <line class="cls-3" x1="57.74" y1="98.23" x2="48.84" y2="98.23"/>
+      <line class="cls-5" x1="36.56" y1="98.23" x2="27.66" y2="98.23"/>
+      <circle class="cls-8" cx="42.7" cy="42.7" r="8.59"/>
+      <ellipse class="cls-4" cx="42.7" cy="42.7" rx="8.59" ry="25.1"/>
+      <ellipse class="cls-9" cx="42.7" cy="42.7" rx="8.59" ry="25.1" transform="translate(-15.63 58.33) rotate(-60)"/>
+      <ellipse class="cls-6" cx="42.7" cy="42.7" rx="25.1" ry="8.59" transform="translate(-15.63 27.07) rotate(-30)"/>
+      <line class="cls-1" x1="42.7" y1="67.8" x2="42.7" y2="90.01"/>
+    </g>
+  </g>
+</svg>

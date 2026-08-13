@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_2" data-name="레이어 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 165.61 63.55">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="118.31" y1="29.47" x2="160.57" y2="29.47" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#63b480"/>
+      <stop offset="1" stop-color="#2070a3"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0" y1="25.96" x2="116.08" y2="25.96" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="61.28" y1="52.07" x2="83.24" y2="52.07" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="130.96" y1="52.07" x2="152.92" y2="52.07" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <path class="cls-4" d="M150.36,14.72l-32.05-7.69v44.9h10.74c.08-7.04,5.84-12.75,12.9-12.75s12.82,5.71,12.9,12.75h5.73v-23.44l-10.22-13.76ZM131.78,16.2l15.2,1.28,8.76,10.99h-23.96v-12.27Z"/>
+      <path class="cls-3" d="M45.26,33.51H0v-5.94h62.27v-3.33H22.56v-5.94h59.72v.26h0v-3.29H26.98v-5.94h18.28v-3.38H13.29V0h102.79v51.92h-30.92c-.08-7.04-5.84-12.75-12.9-12.75s-12.82,5.71-12.9,12.75h-14.09v-8.27h-14.52v-5.94h27.63v1.75h0v-5.94h-13.11Z"/>
+      <path class="cls-2" d="M61.28,52.07c0,6.06,4.92,10.98,10.98,10.98s10.98-4.92,10.98-10.98-4.92-10.98-10.98-10.98-10.98,4.92-10.98,10.98ZM67.14,52.07c0-2.83,2.29-5.12,5.12-5.12s5.12,2.29,5.12,5.12-2.29,5.12-5.12,5.12-5.12-2.29-5.12-5.12Z"/>
+      <path class="cls-1" d="M130.96,52.07c0,6.06,4.92,10.98,10.98,10.98s10.98-4.92,10.98-10.98-4.92-10.98-10.98-10.98-10.98,4.92-10.98,10.98ZM136.83,52.07c0-2.83,2.29-5.12,5.12-5.12s5.12,2.29,5.12,5.12-2.29,5.12-5.12,5.12-5.12-2.29-5.12-5.12Z"/>
+    </g>
+    <line class="cls-5" x1="1.79" y1="63.05" x2="165.61" y2="63.05"/>
+  </g>
+</svg>
