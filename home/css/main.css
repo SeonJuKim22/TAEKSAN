@@ -28,9 +28,12 @@
 
 @media (max-width: 768px) {
 
- .sec-desc  {
-   font-szie:16px;
+  .sec-desc {
+
+    font-size: 14px;
   }
+}
+
 /* ===================================================== */
 /* SECTION 1 : VISUAL ================================== */
 
@@ -122,7 +125,7 @@
   z-index: 30;
   width: 100%;
   height: 100%;
-  padding-top: 50vh;
+  padding-top: 45vh;
   box-sizing: border-box;
   color: #fff;
   text-align: center;
@@ -230,7 +233,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-top: 11rem;
+  margin-top: 9rem;
   pointer-events: auto;
 }
 
@@ -540,8 +543,9 @@
 .solution_sect .mo-tit {
   display: none;
   text-align: center;
-  font-size: 2rem;
+  font-size: 15px;
   color: #374b5e;
+  font-weight: 500;;
 }
 
 /* 브레인올 방식 */
@@ -663,7 +667,6 @@
 }
 
 
-/* ===================================================== */
 /* ARROW =============================================== */
 
 .solution_sect .swiper_btn {
